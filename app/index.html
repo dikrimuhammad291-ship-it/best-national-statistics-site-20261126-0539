@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NusaData — Statistik Indonesia</title>
+<meta name="description" content="Portal statistik nasional Indonesia: penduduk, ekonomi, provinsi, pendidikan, dan kesehatan, dengan angka resmi dan grafik interaktif.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">N</span>
+      <span class="brand-text"><strong>NusaData</strong><small>Statistik Indonesia</small></span>
+    </a>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="#/" data-nav="home">Beranda</a>
+      <a href="#/penduduk" data-nav="penduduk">Penduduk</a>
+      <a href="#/ekonomi" data-nav="ekonomi">Ekonomi</a>
+      <a href="#/provinsi" data-nav="provinsi">Provinsi</a>
+      <a href="#/pendidikan" data-nav="pendidikan">Pendidikan &amp; Kesehatan</a>
+      <a href="#/tentang" data-nav="tentang">Sumber Data</a>
+    </nav>
+    <form class="searchbox" id="searchForm" role="search">
+      <label class="visually-hidden" for="q">Cari statistik</label>
+      <input id="q" name="q" type="search" placeholder="Cari: kemiskinan, PDB, Jawa Barat…" autocomplete="off">
+      <button type="submit">Cari</button>
+    </form>
+  </div>
+</header>
+
+<main id="app" class="wrap" aria-live="polite"></main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <div>
+      <strong>NusaData — Statistik Indonesia</strong>
+      <p>Portal statistik independen yang merangkum angka-angka resmi Indonesia untuk publik. Angka ditampilkan apa adanya beserta tahun dan sumbernya.</p>
+    </div>
+    <div>
+      <p><strong>Jelajahi</strong></p>
+      <p><a href="#/penduduk">Penduduk</a> · <a href="#/ekonomi">Ekonomi</a> · <a href="#/provinsi">Provinsi</a></p>
+      <p><a href="#/pendidikan">Pendidikan &amp; Kesehatan</a> · <a href="#/tentang">Sumber Data</a></p>
+    </div>
+    <div>
+      <p><strong>Catatan</strong></p>
+      <p>Data terakhir diperbarui November 2026. Lihat halaman <a href="#/tentang">Sumber Data</a> untuk rujukan tiap angka.</p>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
